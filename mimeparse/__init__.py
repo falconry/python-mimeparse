@@ -175,7 +175,7 @@ def quality(mime_type: str, ranges: str) -> float:
                   text/html;level=1, text/html;level=2;q=0.4, */*;q=0.5')
     0.7
     """
-    parsed_ranges = [parse_media_range(r) for r in ranges.split(',')]
+    parsed_ranges = [parse_media_range(r) for r in _filter_blank(ranges.split(','))]
 
     return quality_parsed(mime_type, parsed_ranges)
 
