@@ -62,7 +62,10 @@
                 "text/html, image/gif, image/jpeg, *; q=.2, */*; q=.2"
             ],
             0.2
-        ]
+        ],
+        [["text/html", "text/html;q=0.7,"], 0.7],
+        [["text/html", ", text/html;q=0.7"], 0.7],
+        [["text/html", ""], 0]
     ],
 
     "best_match": [
